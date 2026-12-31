@@ -2,6 +2,6 @@
 
 int main()
 {
-  std::cout << "loh";
+  std::cout << "loh\n";
   return 0;
 }
